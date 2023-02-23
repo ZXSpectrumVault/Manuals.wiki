@@ -1,0 +1,1 @@
+We'd like to provide an annotated toggle mode for the ZX Spectrum +3 manual so we need to first collect the errata. We'll put it here!
